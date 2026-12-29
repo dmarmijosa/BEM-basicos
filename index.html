@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BEM Básicos</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,22 +15,22 @@
 <body>
 
 
-    <div class="caja-curso">
-        <h1>CSS La Guía Completa - Flexbox, CSS Grid, SASS +20 proyectos</h1>
-        <p> <a target="blank" rel="nofollow noopener noreferrer" href="https://twitter.com/codigoconjuan"> - Juan De la
+    <header class="caja-curso">
+        <p class="caja-curso__titulo">CSS La Guía Completa - Flexbox, CSS Grid, SASS +20 proyectos</p>
+        <p> <a target="_blank" rel="nofollow noopener noreferrer" href="https://twitter.com/codigoconjuan"> - Juan De la
                 torre @codigoconjuan </a> </p>
-        <a target="blank" rel="nofollow noopener noreferrer" href="https://codigoconjuan.com/">Vísita mi sitio Codigo
+        <a target="_blank" rel="nofollow noopener noreferrer" href="https://codigoconjuan.com/">Visita mi sitio Código
             Con Juan</a>
-    </div>
+    </header>
 
-    <h1>Básicos BEM</h1>
-
-    <div class="contenedor">
-        <div class="productos">
-            <h2 class="productos__heading">Nuestros productos</h2>
+    <main class="contenedor">
+        <h1>Básicos BEM</h1>
+        <section class="productos" aria-labelledby="productos-heading">
+            <h2 class="productos__heading" id="productos-heading">Nuestros productos</h2>
+            <p class="productos__aviso">Ejercicio de maquetación BEM: catálogo ilustrativo, sin carrito ni compras reales.</p>
             <div class="productos__grid">
-                <div class="producto">
-                    <img src="img/producto1.jpg" alt="Imagen producto" class="producto__imagen">
+                <article class="producto">
+                    <img src="img/producto1.jpg" alt="Sillón azul y aparador de madera" class="producto__imagen" loading="lazy">
                     <div class="producto__contenido">
                         <h3 class="producto__nombre">Producto 1</h3>
                         <p class="producto__descripcion">
@@ -40,13 +39,13 @@
                             provident dolores facere eveniet blanditiis incidunt! Excepturi?
                         </p>
                         <div class="producto__precios">
-                            <p class="producto__precio">199€</p>
+                            <p class="producto__precio">199 €</p>
                         </div>
-                        <button type="button" class="producto__boton">Añadir al carrito</button>
+                        <button type="button" class="producto__boton" disabled>Añadir al carrito (demo)</button>
                     </div>
-                </div> <!--Fin de .producto-->
-                <div class="producto">
-                    <img src="img/producto2.jpg" alt="Imagen producto" class="producto__imagen">
+                </article> <!--Fin de .producto-->
+                <article class="producto">
+                    <img src="img/producto2.jpg" alt="Salón con sofá esquinero y mesa baja" class="producto__imagen" loading="lazy">
                     <div class="producto__contenido">
                         <h3 class="producto__nombre">Producto 2</h3>
                         <p class="producto__descripcion">
@@ -55,13 +54,13 @@
                             provident dolores facere eveniet blanditiis incidunt! Excepturi?
                         </p>
                         <div class="producto__precios">
-                            <p class="producto__precio">199€</p>
+                            <p class="producto__precio">199 €</p>
                         </div>
-                        <button type="button" class="producto__boton">Añadir al carrito</button>
+                        <button type="button" class="producto__boton" disabled>Añadir al carrito (demo)</button>
                     </div>
-                </div> <!--Fin de .producto-->
-                <div class="producto">
-                    <img src="img/producto3.jpg" alt="Imagen producto" class="producto__imagen">
+                </article> <!--Fin de .producto-->
+                <article class="producto">
+                    <img src="img/producto3.jpg" alt="Sofá gris con cojines azules" class="producto__imagen" loading="lazy">
                     <div class="producto__contenido">
                         <h3 class="producto__nombre">Producto 3</h3>
                         <p class="producto__descripcion">
@@ -70,13 +69,13 @@
                             provident dolores facere eveniet blanditiis incidunt! Excepturi?
                         </p>
                         <div class="producto__precios">
-                            <p class="producto__precio">199€</p>
+                            <p class="producto__precio">199 €</p>
                         </div>
-                        <button type="button" class="producto__boton">Añadir al carrito</button>
+                        <button type="button" class="producto__boton" disabled>Añadir al carrito (demo)</button>
                     </div>
-                </div> <!--Fin de .producto-->
-                <div class="producto">
-                    <img src="img/producto4.jpg" alt="Imagen producto" class="producto__imagen">
+                </article> <!--Fin de .producto-->
+                <article class="producto">
+                    <img src="img/producto4.jpg" alt="Mesa redonda con sillas negras" class="producto__imagen" loading="lazy">
                     <div class="producto__contenido">
                         <h3 class="producto__nombre">Producto 4</h3>
                         <p class="producto__descripcion">
@@ -85,13 +84,13 @@
                             provident dolores facere eveniet blanditiis incidunt! Excepturi?
                         </p>
                         <div class="producto__precios">
-                            <p class="producto__precio">199€</p>
+                            <p class="producto__precio">199 €</p>
                         </div>
-                        <button type="button" class="producto__boton">Añadir al carrito</button>
+                        <button type="button" class="producto__boton" disabled>Añadir al carrito (demo)</button>
                     </div>
-                </div> <!--Fin de .producto-->
-                <div class="producto">
-                    <img src="img/producto5.jpg" alt="Imagen producto" class="producto__imagen">
+                </article> <!--Fin de .producto-->
+                <article class="producto">
+                    <img src="img/producto5.jpg" alt="Dormitorio con cama y mesillas de madera" class="producto__imagen" loading="lazy">
                     <div class="producto__contenido">
                         <h3 class="producto__nombre">Producto 5</h3>
                         <p class="producto__descripcion">
@@ -100,14 +99,14 @@
                             provident dolores facere eveniet blanditiis incidunt! Excepturi?
                         </p>
                         <div class="producto__precios">
-                            <p class="producto__precio producto__precio--oferta">199€</p>
-                            <p class="producto__precio">99€</p>
+                            <p class="producto__precio producto__precio--oferta"><span class="solo-lectores">Precio anterior: </span><del>199 €</del></p>
+                            <p class="producto__precio"><span class="solo-lectores">Precio actual: </span>99 €</p>
                         </div>
-                        <button type="button" class="producto__boton">Añadir al carrito</button>
+                        <button type="button" class="producto__boton" disabled>Añadir al carrito (demo)</button>
                     </div>
-                </div> <!--Fin de .producto-->
-                <div class="producto">
-                    <img src="img/producto6.jpg" alt="Imagen producto" class="producto__imagen">
+                </article> <!--Fin de .producto-->
+                <article class="producto">
+                    <img src="img/producto6.jpg" alt="Cama con cabecero de madera iluminado" class="producto__imagen" loading="lazy">
                     <div class="producto__contenido">
                         <h3 class="producto__nombre">Producto 6</h3>
                         <p class="producto__descripcion">
@@ -116,19 +115,14 @@
                             provident dolores facere eveniet blanditiis incidunt! Excepturi?
                         </p>
                         <div class="producto__precios">
-                            <p class="producto__precio">199€</p>
+                            <p class="producto__precio">199 €</p>
                         </div>
-                        <button type="button" class="producto__boton">Añadir al carrito</button>
+                        <button type="button" class="producto__boton" disabled>Añadir al carrito (demo)</button>
                     </div>
-                </div> <!--Fin de .producto-->
+                </article> <!--Fin de .producto-->
             </div>
-        </div>
-
-
-
-
-    </div>
-
+        </section>
+    </main>
 </body>
 
 </html>
